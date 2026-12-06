@@ -1,0 +1,9 @@
+{
+  "name": "TailorPro",
+  "short_name": "TailorPro",
+  "lang": "ha",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f4ed",
+  "theme_color": "#173f35"
+}
